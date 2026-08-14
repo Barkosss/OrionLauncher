@@ -1,0 +1,22 @@
+[
+    {
+        "apiPort": 8080,
+        "id": "2b2t",
+        "ipOrDomain": "2b2t.org",
+        "isFavorite": false,
+        "lastChecked": "",
+        "minecraftVersion": "",
+        "modpackName": "",
+        "name": "2b2t.org"
+    },
+    {
+        "apiPort": 8080,
+        "id": "hypixel",
+        "ipOrDomain": "play.hypixel.net",
+        "isFavorite": true,
+        "lastChecked": "",
+        "minecraftVersion": "1.20.4",
+        "modpackName": "Hypixel Network v3.2",
+        "name": "Hypixel"
+    }
+]
